@@ -1,4 +1,7 @@
-# Home
+<div align="center">
+	<img width="256" src="assets/magneto-bw.svg" alt="Harness logo">
+
+</div>
 
 Welcome to the harness wiki!
 This helps the community understand the goal of the project. It is also a good place to develop documentation and tutorials.
