@@ -1,5 +1,5 @@
 <div align="center">
-	<img width="256" src="assets/magneto-bw.svg" alt="Harness logo">
+	<img width="256" src="https://github.com/muse254/harness/blob/main/assets/magneto-bw.svg" alt="Harness logo">
 
 </div>
 
