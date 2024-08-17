@@ -36,9 +36,26 @@ Before any invocation, it bootstraps the application binary by performing a quer
 Functioning as a traditional server, the Node must expose a public URL to be accessible by the Internet Computer.
 This url is used to route requests from the Internet Computer to the IoT device. When it receives a request, it invokes the loaded application using the waPC protocol.
 
+## Summary
+
+| The Canister | The Application | The Harness Node |
+|--------------|-----------------|------------------|
+| **ICP Smart Contract** <br> - Router Functionality <br> - HTTP Outcalls <br> - Embedded Application Binary | **Code on IoT Device** <br> - waPC Protocol Compliance <br> - Stateless Design <br> - Isolated Execution Environment | **Software on IoT Device** <br> - Loads Application Binary <br> - Executes Application using waPC <br> - Queries Canister for Binary |
+| **Internet Computer** | **Runs Isolated Code** | **Public URL** |
+
 ## Bringing it all together
 
-TODO:
+### Diagramatic representation
 
-- [ ] Diagram of the system
-- [ ] Example of the system in action
+```mermaid
+  graph TD;
+  A[Caller from the Internet] -->|Canister query| B((ICP Canister))
+  B -->|Canister query| A
+  B <--> |httpOutcall| C
+  C[Harness Node] -->|waPC| D((Application))
+  D --> |waPC| C
+```
+
+### Sequence diagram
+
+Look at: https://mermaid.js.org/intro/?#sequence-diagram
