@@ -41,14 +41,13 @@ This url is used to route requests from the Internet Computer to the IoT device.
 | The Canister | The Application | The Harness Node |
 |--------------|-----------------|------------------|
 | **ICP Smart Contract** <br> - Router Functionality <br> - HTTP Outcalls <br> - Embedded Application Binary | **Code on IoT Device** <br> - waPC Protocol Compliance <br> - Stateless Design <br> - Isolated Execution Environment | **Software on IoT Device** <br> - Loads Application Binary <br> - Executes Application using waPC <br> - Queries Canister for Binary |
-| **Internet Computer** | **Runs Isolated Code** | **Public URL** |
 
 ## Bringing it all together
 
 ### Diagramatic representation
 
 ```mermaid
-  graph TD;
+graph TD;
   A[Caller from the Internet] -->|Canister query| B((ICP Canister))
   B -->|Canister query| A
   B <--> |httpOutcall| C
